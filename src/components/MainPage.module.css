@@ -1,0 +1,111 @@
+
+.container {
+  max-width: 60%;
+  min-width: 450;
+  margin: auto;
+  padding: 2rem;
+  font-family: sans-serif;
+  background: var(--darkB2);
+  color: var(--darkB1);
+  transition: background 0.3s, color 0.3s;
+}
+@media (max-width: 800px) {
+  .container {
+    max-width: 65%;
+  }
+}
+
+/* When browser width is 500px or less */
+@media (max-width: 500px) {
+  .container {
+    max-width: 80%;
+  }
+}
+.light {
+  color: var(--darkB1);
+  background: var(--darkB3);
+  border: none;
+}
+.dark {
+  color: var(--darkB3);
+  background: var(--darkB1);
+  border: none;
+}
+.btnDark {
+  color: var(--darkB3);
+  background: var(--darkB1);
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btnLight {
+  color: var(--darkB3);
+  background: inherit;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.btn {
+  background: var(--darkB2);
+  border: none;
+  color: var(--darkB1);
+  padding: 0.4rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  color: var(--balance);
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+.jobList {
+  margin-top: 2rem;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  color: #C9D5FD;
+  font-weight: 600;
+}
+
+.jobList select {
+  padding: 0.5rem;
+  border-radius: 4px;
+  width: 100%;
+  height: 100%;
+
+}
+.controls select {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  color: #C9D5FD;
+  background-color: #5061C5;
+  width: 35%;
+  height: 35px;
+}
+
+

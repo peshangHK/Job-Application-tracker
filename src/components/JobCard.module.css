@@ -1,0 +1,51 @@
+
+
+:export {
+  balance : #F3D408;
+  darkB1 : #271B80;
+  darkB2 : #5061C5;
+  darkB3 : #C9D5FD;
+  green1 : #3D853D;
+}
+
+
+.card {
+  background-color: var(--darkB1);
+  color:var(--darkB3);
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.status {
+  color: var(--balance);
+  background-color: var(--balance);
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.card button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--darkB2);
+  color: var(--balance);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background-color: #dc2626;
+  color: var(--darkB3);
+  font-weight: 600;
+}

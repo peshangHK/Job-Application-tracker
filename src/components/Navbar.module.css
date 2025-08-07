@@ -1,0 +1,22 @@
+
+.navCont{
+  display: flex;
+  justify-items: flex-start;
+  align-items: center;
+  padding: 5px 15px;
+  background-color: var(--darkB1);
+  border-bottom: '1px solid #ddd';
+  color: var(--darkB3);
+}
+
+.elements {
+  align-content: right;
+  margin-left: auto;
+  padding: 5px 25px 5px;
+  color: var(--darkB3);
+}
+.elements:hover{
+  text-decoration: underline var(--green1) solid;
+  color: var(--balance);
+}
+
